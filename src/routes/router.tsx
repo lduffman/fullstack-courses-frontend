@@ -1,12 +1,13 @@
 import { createBrowserRouter, Outlet } from "react-router-dom";
 import Layout from "../components/layout/Layout";
 import DemoPage from "../pages/DemoPage";
+import { NotFoundPage } from "@/pages/NotFoundPage";
 
 export const router = createBrowserRouter([
   {
     id: "root",
-    element: <Outlet />,
-    errorElement: <h1>404 Error - Page not found</h1>,
+    element: <Outlet/>,
+    errorElement: <NotFoundPage/>,
     children: [
       {
         element: <Layout displayNavbar={true} />,
