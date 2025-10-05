@@ -9,7 +9,7 @@ export const router = createBrowserRouter([
     errorElement: <h1>404 Error - Page not found</h1>,
     children: [
       {
-        element: <Layout diplayNavbar={true} />,
+        element: <Layout displayNavbar={true} />,
         children: [
           {
             id: "home",

@@ -10,7 +10,7 @@ export type NavBarItemProps = {
 const NavBarItem: FunctionComponent<NavBarItemProps> = ({ label, to, icon }) => {
 
   return (
-    <Link to={to} style={{ margin: '0 1rem' }}>
+    <Link to={to} className="foreground hover:underline p-2">
       {icon && <span style={{ marginRight: '0.5rem' }}>{icon}</span>}
       <span>{label}</span>  
     </Link>

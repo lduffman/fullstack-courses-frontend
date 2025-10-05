@@ -1,11 +1,14 @@
 import { RouterProvider } from 'react-router-dom'
-import './App.css'
 import { router } from './routes/router'
+import { ThemeProvider } from './components/ThemeProvider'
 
 function App() {
 
   return (
-    <RouterProvider router={router} />
+    <ThemeProvider defaultTheme='dark' storageKey='vite-ui-theme'>
+      <RouterProvider router={router} />
+    </ThemeProvider>
+    
   )
 }
 

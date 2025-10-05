@@ -3,17 +3,25 @@ import { Outlet } from "react-router-dom";
 import NavBar from "./NavBar";
 
 export type LayoutProps = {
-  diplayNavbar?: boolean;
-}
+  displayNavbar?: boolean;
+};
 
-const Layout: FunctionComponent<LayoutProps> = ({ diplayNavbar }) => {
-
+const Layout: FunctionComponent<LayoutProps> = ({ displayNavbar }) => {
   return (
-    <main style={{ padding: '1rem' }}>
-      {diplayNavbar && <NavBar />}
-      <Outlet />
-    </main>
-  )
+    <div className="min-h-screen flex flex-col bg-background text-foreground">
+      {/* Navbar */}
+      {displayNavbar && (
+        <header className="sticky top-0 z-50 bg-background/80 shadow-sm backdrop-blur min-h-[3rem] flex items-center justify-center">
+          <NavBar />
+        </header>
+      )}
+
+      {/* Page Content */}
+      <main className="flex-1 w-full bg-muted mx-auto px-[1rem]">
+        <Outlet />
+      </main>
+    </div>
+  );
 };
 
 export default Layout;
