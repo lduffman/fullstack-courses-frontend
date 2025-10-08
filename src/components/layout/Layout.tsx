@@ -17,7 +17,7 @@ const Layout: FunctionComponent<LayoutProps> = ({ displayNavbar }) => {
       )}
 
       {/* Page Content */}
-      <main className="flex-1 w-full bg-muted mx-auto px-[1rem]">
+      <main className="flex-1 w-full bg-muted mx-auto flex items-center justify-center px-[1rem]">
         <Outlet />
       </main>
     </div>

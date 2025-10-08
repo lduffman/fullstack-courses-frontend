@@ -1,7 +1,8 @@
 import { createBrowserRouter, Outlet } from "react-router-dom";
-import Layout from "../components/layout/Layout";
-import DemoPage from "../pages/DemoPage";
+import Layout from "@/components/layout/Layout";
+import DemoPage from "@/pages/DemoPage";
 import { NotFoundPage } from "@/pages/NotFoundPage";
+import HomePage from "@/pages/HomePage";
 
 export const router = createBrowserRouter([
   {
@@ -15,7 +16,7 @@ export const router = createBrowserRouter([
           {
             id: "home",
             index: true,
-            element: <h1>Home Page</h1>,
+            element: <HomePage />,
           },
           {
             id: "demo",
