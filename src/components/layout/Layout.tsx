@@ -8,7 +8,7 @@ export type LayoutProps = {
 
 const Layout: FunctionComponent<LayoutProps> = ({ displayNavbar }) => {
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground">
+    <div className="min-h-screen min-w-[375px] flex flex-col bg-background text-foreground">
       {/* Navbar */}
       {displayNavbar && (
         <header className="sticky top-0 z-50 bg-background/80 shadow-sm backdrop-blur min-h-[3rem] flex items-center justify-center">

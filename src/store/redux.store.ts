@@ -3,6 +3,8 @@ import { setupListeners } from "@reduxjs/toolkit/query";
 
 import baseApi from "./api/base.api";
 import exampleSlice from "./slices/example.slice";
+import { authSlice } from "./slices/auth.slice";
+import { userSlice } from "./slices/user.slice";
 
 const reduxStore = configureStore({
   reducer: {
@@ -10,6 +12,8 @@ const reduxStore = configureStore({
     [baseApi.reducerPath]: baseApi.reducer,
     // slices
     [exampleSlice.reducerPath]: exampleSlice.reducer,
+    [authSlice.reducerPath]: authSlice.reducer,
+    [userSlice.reducerPath]: userSlice.reducer,
   },
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware()
