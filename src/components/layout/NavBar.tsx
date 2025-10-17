@@ -3,7 +3,7 @@ import NavBarItem from "@/components/layout/NavBarItem";
 import { ModeToggle } from "@/components/layout/ToggleMode";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/auth.hooks";
-import { HomeIcon, MicroscopeIcon } from "lucide-react";
+import { FilmIcon, HomeIcon, MicroscopeIcon, SquareUserIcon } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const NavBar: FunctionComponent = () => {
@@ -12,6 +12,8 @@ const NavBar: FunctionComponent = () => {
   const navItems = [
     { label: "Home", to: "/", icon: <HomeIcon /> },
     { label: "Demo", to: "/demo", icon: <MicroscopeIcon /> },
+    { label: "Library", to: "/library", icon: <FilmIcon /> },
+    ...(isAuthenticated ? [{ label: "My Library", to: "/my-library", icon: <SquareUserIcon /> }] : []),
   ];
 
   return (

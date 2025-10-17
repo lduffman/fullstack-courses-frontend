@@ -5,6 +5,7 @@ import baseApi from "./api/base.api";
 import exampleSlice from "./slices/example.slice";
 import { authSlice } from "./slices/auth.slice";
 import { userSlice } from "./slices/user.slice";
+import { librarySlice } from "./slices/library.slice";
 
 const reduxStore = configureStore({
   reducer: {
@@ -14,6 +15,7 @@ const reduxStore = configureStore({
     [exampleSlice.reducerPath]: exampleSlice.reducer,
     [authSlice.reducerPath]: authSlice.reducer,
     [userSlice.reducerPath]: userSlice.reducer,
+    [librarySlice.reducerPath]: librarySlice.reducer,
   },
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware()
